@@ -25320,12 +25320,6 @@ references:
   isSpec: "True"
   fullName: ACadSharp.Entities.Spline.Knots
   nameWithType: Spline.Knots
-- uid: ACadSharp.Entities.Spline.MaxDegree
-  name: MaxDegree
-  href: api/ACadSharp.Entities.Spline.html#ACadSharp_Entities_Spline_MaxDegree
-  commentId: F:ACadSharp.Entities.Spline.MaxDegree
-  fullName: ACadSharp.Entities.Spline.MaxDegree
-  nameWithType: Spline.MaxDegree
 - uid: ACadSharp.Entities.Spline.Normal
   name: Normal
   href: api/ACadSharp.Entities.Spline.html#ACadSharp_Entities_Spline_Normal
@@ -35214,6 +35208,19 @@ references:
   commentId: T:ACadSharp.IO.CadReaderConfiguration
   fullName: ACadSharp.IO.CadReaderConfiguration
   nameWithType: CadReaderConfiguration
+- uid: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  name: CreateDefaults
+  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_CreateDefaults
+  commentId: P:ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  fullName: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  nameWithType: CadReaderConfiguration.CreateDefaults
+- uid: ACadSharp.IO.CadReaderConfiguration.CreateDefaults*
+  name: CreateDefaults
+  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_CreateDefaults_
+  commentId: Overload:ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  isSpec: "True"
+  fullName: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  nameWithType: CadReaderConfiguration.CreateDefaults
 - uid: ACadSharp.IO.CadReaderConfiguration.Failsafe
   name: Failsafe
   href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_Failsafe
@@ -35978,19 +35985,6 @@ references:
   isSpec: "True"
   fullName: ACadSharp.IO.DxfReaderConfiguration.ClearCache
   nameWithType: DxfReaderConfiguration.ClearCache
-- uid: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  name: CreateDefaults
-  href: api/ACadSharp.IO.DxfReaderConfiguration.html#ACadSharp_IO_DxfReaderConfiguration_CreateDefaults
-  commentId: P:ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  fullName: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  nameWithType: DxfReaderConfiguration.CreateDefaults
-- uid: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults*
-  name: CreateDefaults
-  href: api/ACadSharp.IO.DxfReaderConfiguration.html#ACadSharp_IO_DxfReaderConfiguration_CreateDefaults_
-  commentId: Overload:ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  isSpec: "True"
-  fullName: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  nameWithType: DxfReaderConfiguration.CreateDefaults
 - uid: ACadSharp.IO.DxfWriter
   name: DxfWriter
   href: api/ACadSharp.IO.DxfWriter.html
